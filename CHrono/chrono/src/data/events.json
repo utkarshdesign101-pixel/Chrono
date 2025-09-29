@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Big Bang",
+    "year": "-13798000000",
+    "type": "cosmic",
+    "description": "The universe begins with the Big Bang.",
+    "location": { "lat": 0, "lng": 0 }
+  },
+  {
+    "id": 2,
+    "title": "First Life on Earth",
+    "year": "-4000000000",
+    "type": "cosmic",
+    "description": "Earliest evidence of life on Earth.",
+    "location": { "lat": -20, "lng": 30 }
+  },
+  {
+    "id": 3,
+    "title": "Sumerian Civilization",
+    "year": "-4500",
+    "type": "civilization",
+    "description": "Rise of the Sumerian civilization in Mesopotamia.",
+    "location": { "lat": 31.5, "lng": 45.5 }
+  },
+  {
+    "id": 4,
+    "title": "Egyptian Pyramids Built",
+    "year": "-2560",
+    "type": "civilization",
+    "description": "Construction of the Great Pyramid of Giza.",
+    "location": { "lat": 29.9792, "lng": 31.1342 }
+  },
+  {
+    "id": 5,
+    "title": "Birth of Buddhism",
+    "year": "-563",
+    "type": "religion",
+    "description": "Siddhartha Gautama (Buddha) is born.",
+    "location": { "lat": 27.6833, "lng": 83.4333 }
+  },
+  {
+    "id": 6,
+    "title": "Crucifixion of Jesus",
+    "year": "30",
+    "type": "religion",
+    "description": "Jesus of Nazareth is crucified in Jerusalem.",
+    "location": { "lat": 31.7683, "lng": 35.2137 }
+  },
+  {
+    "id": 7,
+    "title": "Black Death Pandemic",
+    "year": "1347",
+    "type": "pandemic",
+    "description": "The Black Death spreads across Europe.",
+    "location": { "lat": 48.8566, "lng": 2.3522 }
+  },
+  {
+    "id": 8,
+    "title": "Printing of Gutenberg Bible",
+    "year": "1455",
+    "type": "text",
+    "description": "First major book printed using mass-produced movable metal type.",
+    "location": { "lat": 49.9929, "lng": 8.2473 }
+  },
+  {
+    "id": 9,
+    "title": "Declaration of Independence",
+    "year": "1776",
+    "type": "civilization",
+    "description": "United States Declaration of Independence is adopted.",
+    "location": { "lat": 39.9526, "lng": -75.1652 }
+  },
+  {
+    "id": 10,
+    "title": "COVID-19 Pandemic Declared",
+    "year": "2020",
+    "type": "pandemic",
+    "description": "World Health Organization declares COVID-19 a pandemic.",
+    "location": { "lat": 46.2044, "lng": 6.1432 }
+  }
+]
